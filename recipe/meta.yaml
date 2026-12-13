@@ -3,7 +3,7 @@
 
 package:
   name: r-options
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 41b4aad4c68dbc0c83f1a644fef1ef10f1bf7bdfed0d3d3c7eb8d33b06f11dd8
 
 build:
-  number: 1
+  number: 2
   noarch: generic
   rpaths:
     - lib/R/lib/
